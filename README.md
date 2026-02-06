@@ -4,7 +4,8 @@
 The **Email Spam Classifier** is a machine learning–based application that automatically classifies emails as **Spam** or **Not Spam (Ham)**.  
 The system uses **Natural Language Processing (NLP)** techniques to analyze email content and applies machine learning algorithms to make accurate predictions.
 
-This project demonstrates the practical implementation of **text classification** using Python.
+This project demonstrates the practical implementation of **text classification** using Python.  
+[Explore my Reaserch paper "COMPARATIVE STUDY OF NAÏVE BAYES AND SUPPORT VECTOR MACHINE FOR EMAIL AND SMS SPAM DETECTION" published in IJIRT-International Journal of Innovative Research in Technology](https://ijirt.org/article?manuscript=184180)
 
 ---
 
